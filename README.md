@@ -3,7 +3,7 @@
 Versatile Discord bot with extensive commands for entertainment and utility. Features a competitive economy system, minigames, and real-time data fetching.
 
 > [!WARNING]
-> This repository is archived and is no longer maintained. The official hosted bot is offline and is not coming back. I stopped hosting it, and I do not plan to run it again. I'm leaving the code up in case anyone wants to host their own instance or learn from it.
+> This repository is archived and is no longer maintained. The official hosted bot is offline and is not coming back. I'm leaving the code up in case anyone wants to host their own instance or learn from it.
 
 <p align="center">
   <img src="demo.png" alt="Botterfly screenshot" />
