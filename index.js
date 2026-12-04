@@ -1,3 +1,6 @@
+// Botterfly: a Discord bot with commands for entertainment and utility, an economy system, and minigames.
+// Copyright (C) 2026 Davis Stanko (https://davisstanko.com)
+// License: GPL-3.0-only (see LICENSE.md).
 // Require the necessary discord.js classes
 const fs = require("node:fs");
 const path = require("node:path");
